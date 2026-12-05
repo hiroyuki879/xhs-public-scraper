@@ -1,0 +1,11 @@
+# 抓取结果和游客浏览器资料（含 Cookie 和他人数据），不要提交
+xhs_output/
+.xhs_guest_profile/
+
+# 打包产物
+build/
+dist/
+*.spec
+
+__pycache__/
+*.pyc
